@@ -1,42 +1,73 @@
-🚗 Cadastro de Veículos e Proprietários
-📌 Sobre o projeto
+# Cadastro de Veículos e Proprietários
 
-Este projeto consiste em um banco de dados para cadastro e gerenciamento de veículos e seus proprietários.
+## Sobre o projeto
 
-O sistema permite armazenar informações dos proprietários, registrar veículos, consultar multas e acompanhar manutenções.
+Projeto de banco de dados desenvolvido em MySQL com o objetivo de organizar informações sobre veículos, proprietários, multas e manutenções.
 
-🛠️ Tecnologias utilizadas
-MySQL
-SQL
-MySQL Workbench
+O projeto foi desenvolvido para colocar em prática os conhecimentos adquiridos durante as aulas de banco de dados, trabalhando com armazenamento, organização e manipulação de informações utilizando SQL.
 
-🗄️ Estrutura do banco de dados
+## Tecnologias utilizadas
 
-O banco de dados possui quatro tabelas principais:
+- MySQL 8.0.46
+- MySQL Workbench
+- SQL
+- Git e GitHub
 
-Proprietários: armazena os dados dos proprietários.
-Veículos: armazena informações dos veículos cadastrados.
-Multas: registra multas relacionadas aos veículos.
-Manutenções: armazena o histórico de manutenções.
+## Funcionalidades do banco de dados
 
+- Cadastro de proprietários;
+- Cadastro de veículos;
+- Registro de multas;
+- Registro de manutenções;
+- Consulta de registros;
+- Organização dos dados em tabelas.
 
-⚙️ Funcionalidades
-Cadastro de proprietários.
-Cadastro de veículos.
-Consulta de veículos pela placa.
-Consulta de veículos por proprietário.
-Registro de multas.
-Registro de manutenções.
-Atualização e exclusão de registros.
+## Estrutura do banco de dados
 
+O banco de dados `cadastro_veiculos` é dividido em quatro tabelas:
 
-▶️ Como executar
-Instale o MySQL.
-Abra o MySQL Workbench.
-Execute o script SQL disponível no projeto.
-O banco de dados será criado e estará pronto para utilização.
-🎯 Objetivo
+| Tabela | Descrição |
+|---|---|
+| proprietarios | Armazena os dados dos proprietários. |
+| veiculos | Armazena as informações dos veículos. |
+| multas | Armazena os registros de multas. |
+| manutencoes | Armazena o histórico de manutenções. |
 
-Praticar conceitos de banco de dados relacionais, criação de tabelas, chaves primárias, chaves estrangeiras e consultas SQL.
+## Arquivos do projeto
 
-Projeto desenvolvido para fins de estudo.
+| Arquivo | Descrição |
+|---|---|
+| cadastro_veiculos_proprietarios.sql | Dados dos proprietários. |
+| cadastro_veiculos_veiculos.sql | Dados dos veículos. |
+| cadastro_veiculos_multas.sql | Registros de multas. |
+| cadastro_veiculos_manutencoes.sql | Registros de manutenções. |
+
+## Como executar
+
+1. Clone ou baixe este repositório.
+2. Abra o MySQL Workbench.
+3. Crie um banco de dados chamado `cadastro_veiculos`.
+4. Crie as tabelas com suas respectivas estruturas.
+5. Importe os arquivos SQL, começando pelos proprietários, veículos, multas e manutenções.
+6. Execute as consultas para visualizar os registros.
+
+**Observação:** os arquivos disponíveis no repositório contêm os dados exportados das tabelas. Para realizar a importação, é necessário que suas estruturas já estejam criadas.
+
+## Objetivo do projeto
+
+Praticar os principais conceitos de banco de dados relacionais, como:
+
+- Criação e organização de tabelas;
+- Chaves primárias e estrangeiras;
+- Relacionamento entre tabelas;
+- Inserção e consulta de dados;
+- Manipulação de registros;
+- Exportação e importação de bancos de dados.
+
+## Autor
+
+Desenvolvido por Luis Gustavo.
+
+GitHub: [LuisGustavoSNN](https://github.com/LuisGustavoSNN)
+
+Projeto desenvolvido para fins de aprendizado.
